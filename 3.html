@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        .hero {
+            background-color: #00aaff;
+            color: white;
+            text-align: center;
+            padding: 50px 0;
+            position: relative;
+        }
+        .hero .absolute-box {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background-color: #ffaa00;
+            padding: 10px;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+            padding: 20px;
+        }
+        .feature {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #003366;
+            color: white;
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>Welcome to Our Landing Page</h1>
+        <p>Your success starts here</p>
+        <div class="absolute-box">Special Offer</div>
+    </div>
+
+    <div class="container">
+        <div class="features">
+            <div class="feature">
+                <h2>Feature 1</h2>
+                <p>Description of feature 1.</p>
+            </div>
+            <div class="feature">
+                <h2>Feature 2</h2>
+                <p>Description of feature 2.</p>
+            </div>
+            <div class="feature">
+                <h2>Feature 3</h2>
+                <p>Description of feature 3.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div>&copy; 2024 Company Name</div>
+        <div>Follow us on social media</div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Designs</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.min.css" rel="stylesheet"> <!-- Bootstrap Icons -->
+    <style>
+        body {
+            margin-top: 70px;
+            background-image: url('housebackground2.2.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .navbar {
+            margin-bottom: 20px;
+        }
+        .navbar .nav-link.active {
+            color: #ffc107;
+        }
+        .design-card {
+            margin-bottom: 30px;
+            border: none; /* Remove card border */
+            border-radius: 8px; /* Rounded corners */
+            overflow: hidden; /* Ensure content fits within card */
+        }
+        .design-card img {
+            width: 100%; /* Ensure image covers the card */
+            height: 200px; /* Fixed height */
+            object-fit: cover; /* Cover image without distortion */
+        }
+        .card-body {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .footer {
+            background-color: #343a40;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        .footer a {
+            color: #ffc107;
+            text-decoration: none;
+        }
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        .social-links a {
+            color: #fff;
+            margin: 0 10px;
+            font-size: 20px;
+        }
+        .social-links a:hover {
+            color: #ffc107;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><span class="text-warning">Build</span>CON</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="view-designs.html">View Designs</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <h2 class="text-center mb-4">Our Design Showcase</h2>
+        <div class="row">
+            <!-- Design Card 1 -->
+            <div class="col-md-4">
+                <div class="card design-card">
+                    <img src="design1.jpeg" class="card-img-top" alt="Minimalist Kitchen">
+                    <div class="card-body">
+                        <h5 class="card-title">Minimalist Kitchen</h5>
+                        <p class="card-text">A sleek kitchen design with clean lines and a minimalist aesthetic, ideal for modern living.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Design Card 2 -->
+            <div class="col-md-4">
+                <div class="card design-card">
+                    <img src="design2.jpg" class="card-img-top" alt="Modern Living Room">
+                    <div class="card-body">
+                        <h5 class="card-title">Modern Living Room</h5>
+                        <p class="card-text">A contemporary living room design with an emphasis on comfort and style, featuring clean lines and modern decor.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Design Card 3 -->
+            <div class="col-md-4">
+                <div class="card design-card">
+                    <img src="design3.jpg" class="card-img-top" alt="Cozy Bedroom">
+                    <div class="card-body">
+                        <h5 class="card-title">Cozy Bedroom</h5>
+                        <p class="card-text">A warm and inviting bedroom design with plush furnishings and a relaxed atmosphere, perfect for unwinding.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Design Card 4 -->
+            <div class="col-md-4">
+                <div class="card design-card">
+                    <img src="design4.jpg" class="card-img-top" alt="Elegant Bathroom">
+                    <div class="card-body">
+                        <h5 class="card-title">Elegant Bathroom</h5>
+                        <p class="card-text">A luxurious bathroom design featuring modern fixtures and a serene, spa-like atmosphere.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Design Card 5 -->
+            <div class="col-md-4">
+                <div class="card design-card">
+                    <img src="design5.jpg" class="card-img-top" alt="Functional Home Office">
+                    <div class="card-body">
+                        <h5 class="card-title">Functional Home Office</h5>
+                        <p class="card-text">A practical and stylish home office design that enhances productivity while providing comfort.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Design Card 6 -->
+            <div class="col-md-4">
+                <div class="card design-card">
+                    <img src="design6.jpg" class="card-img-top" alt="Inviting Dining Room">
+                    <div class="card-body">
+                        <h5 class="card-title">Inviting Dining Room</h5>
+                        <p class="card-text">A charming dining room design perfect for family gatherings and elegant meals.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Design Card 7 -->
+            <div class="col-md-4">
+                <div class="card design-card">
+                    <img src="design7.jpeg" class="card-img-top" alt="Spacious Entryway">
+                    <div class="card-body">
+                        <h5 class="card-title">Spacious Entryway</h5>
+                        <p class="card-text">An entryway design that combines functionality with a welcoming atmosphere, featuring stylish storage solutions.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Design Card 8 -->
+            <div class="col-md-4">
+                <div class="card design-card">
+                    <img src="design8.jpg" class="card-img-top" alt="Charming Patio">
+                    <div class="card-body">
+                        <h5 class="card-title">Charming Patio</h5>
+                        <p class="card-text">An outdoor patio design perfect for relaxation and entertaining, with comfortable seating and stylish decor.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Design Card 9 -->
+            <div class="col-md-4">
+                <div class="card design-card">
+                    <img src="design9.jpg" class="card-img-top" alt="Stylish Laundry Room">
+                    <div class="card-body">
+                        <h5 class="card-title">Exciting pool</h5>
+                        <p class="card-text">A well-organized laundry room with modern appliances and efficient storage solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>All Rights Reserved © BuildCON</p>
+            <p>
+                Email: <a href="mailto:info@buildcon.com">info@buildcon.com</a> | 
+                Contact: <a href="tel:01-4442232">4442232</a>
+            </p>
+            <p>Location: 123 Putalisadak, Kathmandu, Nepal</p>
+            <div class="social-links">
+                <a href="#" class="bi bi-facebook" title="Facebook"></a>
+                <a href="#" class="bi bi-twitter" title="Twitter"></a>
+                <a href="#" class="bi bi-linkedin" title="LinkedIn"></a>
+                <a href="#" class="bi bi-instagram" title="Instagram"></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

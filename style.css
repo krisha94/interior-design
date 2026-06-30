@@ -1,0 +1,230 @@
+* {
+  font-family: Montserrat;
+}
+
+body {
+  background: #f1fbff;
+}
+
+.section-padding {
+  padding: 100px 0;
+}
+
+.carousel-item {
+  height: 100vh;
+  min-height: 300px;
+}
+
+.carousel-caption {
+  bottom: 220px;
+  z-index: 2;
+}
+
+.carousel-caption h5 {
+  font-size: 45px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-top: 25px;
+  color: #fff; /* Ensure the text color contrasts well with the background */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Adds a subtle shadow to the text */
+}
+
+.carousel-caption p {
+  width: 60%;
+  margin: auto;
+  font-size: 18px;
+  line-height: 1.9;
+  color: #fff; /* Ensure paragraph text is readable */
+}
+
+.carousel-inner::before {
+  content: ' ';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.5); /* Slightly less dark to ensure text readability */
+  z-index: 1;
+}
+
+.navbar-nav a {
+  font-size: 15px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.navbar-light .navbar-brand {
+  color: #000;
+  font-size: 25px;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.navbar-light .navbar-brand:focus,
+.navbar-light .navbar-brand:hover {
+  color: #000;
+}
+
+.navbar-light .navbar-nav .navbar-link {
+  color: #000;
+}
+
+.w-100 {
+  height: 100vh;
+}
+
+.services .card-body i {
+  font-size: 50px;
+}
+
+.team .card-body i {
+  font-size: 20px;
+}
+
+.portfolio .card {
+  box-shadow: 15px 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.team .card {
+  box-shadow: 15px 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  .carousel-caption {
+      bottom: 370px;
+  }
+  .carousel-caption p {
+      width: 100%;
+  }
+  .card {
+      margin-bottom: 30px;
+  }
+  .img-area img {
+      width: 100%;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .navbar-nav {
+      text-align: center;
+  }
+  .carousel-caption {
+      bottom: 125px;
+  }
+  .carousel-caption h5 {
+      font-size: 17px;
+  }
+  .carousel-caption p {
+      width: 100%;
+      line-height: 1.6;
+      font-size: 12px;
+  }
+  .about-text {
+      padding-top: 50px;
+  }
+  .card {
+      margin-bottom: 30px;
+  }
+}
+.about-section-padding {
+  padding: 100px 0;
+  background-image: url('housebackground.jpg'); /* Replace with your background image path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff; /* Ensure text color contrasts well with the background */
+}
+
+.about-text {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.5); /* Optional: add a semi-transparent background to improve text readability */
+  border-radius: 10px;
+}
+
+.about-text h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.about-text .btn-warning {
+  margin-top: 15px;
+}
+/* General Card Styles */
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Ensures card-body stretches to fill the card */
+.card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Ensures consistent card size */
+.card-text {
+  flex-grow: 1;
+}
+
+/* Ensures button stays at the bottom of the card */
+.btn {
+  margin-top: auto;
+}
+
+/* Service Card Specific Styles */
+.services .card {
+  border: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.services .card-body i {
+  font-size: 50px;
+}
+
+/* Additional Cards (Best Quality, Integrity, Sustainability) */
+.card.text-white {
+  background-color: #333; /* Dark background for better contrast */
+  color: #fff;
+}
+
+.card.text-white .card-body {
+  text-align: center;
+}
+
+.card.text-white .btn-warning {
+  color: #000; /* Dark text for contrast */
+  background-color: #ffea00; /* Bright yellow button */
+  border: none;
+}
+
+.card.text-white .card-body i {
+  font-size: 50px; /* Same icon size for consistency */
+}
+
+/* Responsive Adjustments */
+@media only screen and (max-width: 767px) {
+  .card {
+    margin-bottom: 30px;
+  }
+
+  .card-body {
+    padding: 20px;
+  }
+
+  .btn {
+    margin-top: 20px;
+  }
+}
